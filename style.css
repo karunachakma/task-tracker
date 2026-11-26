@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6f8;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  padding: 50px 16px;
+}
+
+.tracker-container {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border: 1.5px solid #d1d5db;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.tracker-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #111827;
+}
+
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 11px 42px 11px 14px;
+  font-size: 14px;
+  border: 1.5px solid #9ca3af;
+  border-radius: 8px;
+  outline: none;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.input-box input::placeholder {
+  color: #9ca3af;
+}
+
+.input-box input:focus {
+  border-color: #374151;
+}
+
+.enter-icon {
+  position: absolute;
+  right: 8px;
+  background-color: #1f2937;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  pointer-events: none;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 4px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.task-checkbox {
+  width: 17px;
+  height: 17px;
+  accent-color: #6b7280;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-text {
+  font-size: 14px;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #374151;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}

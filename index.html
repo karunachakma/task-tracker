@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="tracker-container">
+    <h1 class="tracker-title">Task Tracker</h1>
+
+    <div class="input-box">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Start writing and press enter to create task"
+        autocomplete="off"
+      >
+      <span class="enter-icon" aria-hidden="true">↵</span>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
